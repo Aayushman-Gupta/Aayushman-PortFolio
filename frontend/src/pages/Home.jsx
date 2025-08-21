@@ -37,7 +37,7 @@ function Home() {
 >
   <TypeAnimation
     sequence={[
-      "Full Stack Developer 🚀",
+      "Software Developer | ML 🚀",
       1500,
       "MERN Stack Expert 💻",
       1500,
